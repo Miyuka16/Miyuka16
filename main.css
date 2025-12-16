@@ -1,0 +1,14 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    font-size: 17px;
+}
+h1{
+    font-size: 70px;
+    text-align: center;
+
+}
+img{
+    width: 300px;
+}
